@@ -1,0 +1,13 @@
+01_basic_read
+02_basic_write
+03_batch_operations
+04_file_copy
+05_echo_server
+*.o
+*.tmp
+test_file_*.txt
+output.txt
+copied_file.txt
+copied_file.bin
+large_test.bin
+test_data.txt
